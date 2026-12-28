@@ -1,4 +1,4 @@
-FROM mariadb:10.10@sha256:334b315c10e5d0db1dc2305bfa27f7760335272a157364158dc30b10b70dfa9b
+FROM mariadb:10.11@sha256:c337adf7a93246ddfda55015e45c8c7a0c7cb04674e4fcde7f8c471dd4f1cf71
 
 LABEL maintainer="team@appwrite.io"
 
